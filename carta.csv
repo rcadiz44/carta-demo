@@ -1,0 +1,29 @@
+categoria,nombre,descripcion,precio,disponible
+Promociones,Italiano + bebida,Completo italiano y bebida en lata 350cc,4500,si
+Promociones,Barros Luco + papas,Barros Luco con papas fritas chicas,7900,si
+Promociones,Once para dos,"2 cafés o tés, 2 tostadas con palta y 1 trozo de kuchen",8900,si
+Promociones,,De lunes a viernes hasta las 17:00.,,
+Sándwiches,Barros Luco,Carne a la plancha y queso derretido,6900,si
+Sándwiches,Churrasco italiano,"Carne, tomate, palta y mayonesa casera",7200,si
+Sándwiches,Chacarero,"Carne, tomate, poroto verde y ají verde",7200,si
+Sándwiches,Lomito completo,"Lomo de cerdo, tomate, chucrut y mayonesa casera",7500,si
+Sándwiches,Ave palta,Pollo deshilachado y palta,5900,si
+Sándwiches,Vegetariano,"Champiñón salteado, queso, tomate, palta y lechuga",6200,no
+Sándwiches,,"Elige tu pan: frica, marraqueta o molde.",,
+Completos,Italiano,"Tomate, palta y mayonesa casera",Normal 2900 / XL 3900,si
+Completos,Dinámico,"Tomate, palta, chucrut, salsa americana y mayonesa",Normal 3200 / XL 4200,si
+Completos,As italiano,"Carne picada, tomate, palta y mayonesa",Normal 4500 / XL 5500,si
+Para compartir,Papas fritas,,Chica 2900 / Grande 4900,si
+Para compartir,Salchipapa,Papas fritas con salchicha,5500,si
+Para compartir,Chorrillana,"Papas fritas, carne, cebolla caramelizada y huevo frito",Para 2 11900 / Para 4 16900,si
+Para compartir,Empanaditas de queso,6 unidades,4900,si
+Cafetería,Espresso,,1900,si
+Cafetería,Cortado,,2400,si
+Cafetería,Capuchino,,2900,si
+Cafetería,Té o infusión,,1600,si
+Cafetería,Tostadas con palta,,2900,si
+Cafetería,Kuchen del día,Pregunta por el sabor de hoy,3200,si
+Bebidas y jugos,Bebida en lata,350cc,1800,si
+Bebidas y jugos,Agua mineral,Con o sin gas,1500,si
+Bebidas y jugos,Jugo natural,"Frutilla, mango, piña o frambuesa",3200,si
+Bebidas y jugos,Limonada menta jengibre,,3400,si

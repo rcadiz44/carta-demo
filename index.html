@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c2421">
+  <meta name="robots" content="noindex">
+  <title>Carta · Fuente Aurora (demo)</title>
+  <meta name="description" content="Carta digital de demostración. Fuente Aurora es un local ficticio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Yellowtail&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-aviso">Carta de demostración · local ficticio</div>
+
+  <header class="hero">
+    <div class="logo" aria-label="Aurora, fuente y café">
+      <span class="logo-name">Aurora</span>
+      <span class="logo-sub">fuente &amp; café</span>
+    </div>
+    <p class="hero-lema">Nuestra carta</p>
+    <p class="hero-info" id="info"></p>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="Categorías"></nav>
+
+  <main>
+    <div class="search">
+      <input id="buscar" type="search" placeholder="Buscar en la carta…" aria-label="Buscar en la carta" autocomplete="off">
+    </div>
+    <div id="carta" aria-live="polite">
+      <p class="estado">Cargando carta…</p>
+    </div>
+  </main>
+
+  <footer>
+    <p class="pie-marca">Aurora, fuente &amp; café</p>
+    <p id="pie"></p>
+    <p class="nota">Precios en pesos chilenos, IVA incluido.</p>
+    <p class="nota">Demo de carta digital autoadministrable · Cetrix</p>
+  </footer>
+
+  <a id="whatsapp" class="whatsapp" hidden target="_blank" rel="noopener">Pedir por WhatsApp</a>
+
+  <script src="config.js"></script>
+  <script src="carta-respaldo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
